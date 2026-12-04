@@ -1,0 +1,119 @@
+{
+  "SHARED": {
+    "button": {
+      "search": "Cerca",
+      "cancel": "Annulla",
+      "back": "Torna indietro"
+    },
+    "select": {
+      "placeHolder": {
+        "language": "Lingua"
+      },
+      "language": {
+        "italian": "Italiano",
+        "english": "Inglese"
+      }
+    },
+    "form": {
+      "name": {
+        "placeholder": "Inserisci nome",
+        "label": "Nome",
+        "textFeedback": "Il nome deve avere minimo 5 caratteri"
+      },
+      "surname": {
+        "placeholder": "Inserisci cognome",
+        "label": "Cognome",
+        "textFeedback": "Il cognome deve avere minimo 5 caratteri"
+      },
+      "date": {
+        "placeholder": "gg/mm/aaaa",
+        "label": "Data di nascita",
+        "textFeedback": "La data è obbligatoria"
+      },
+      "nation": {
+        "placeholder": "Inserisci la nazione",
+        "label": "Nazione",
+        "textFeedback": "La nazione è obbligatoria"
+      },
+      "city": {
+        "placeholder": "Inserisci la città",
+        "label": "Città",
+        "textFeedback": "La città è obbligatoria"
+      },
+      "gender": {
+        "placeholder": "Inserisci il genere",
+        "label": "Genere"
+      },
+      "mail": {
+        "placeholder": "Inserisci la mail",
+        "label": "Mail",
+        "textFeedback": "Inserisci una email valida"
+      },
+      "cf": {
+        "placeholder": "Inserisci il Codice Fiscale",
+        "label": "Codice Fiscale",
+        "textFeedback": "Inserisci un Codice Fiscale valido"
+      },
+      "telefono": {
+        "placeholder": "Inserisci il numero di telefono",
+        "label": "Numero di telefono",
+        "textFeedback": "Inserisci un numero di telefono valido"
+      }
+    },
+    "side-bar": {
+      "home": "Home",
+      "service": "Servizi",
+      "question": "Domande",
+      "profile": "Profilo",
+      "support": "Assistenza",
+      "settings": "Impostazioni",
+      "tables": "Tabelle",
+      "test": "Prova"
+    }
+  },
+
+  "tabelle-section": {
+    "title": "Tabelle",
+    "table": {
+      "title": {
+        "name": "Nome",
+        "surname": "Cognome",
+        "date": "Data",
+        "nation": "Nazione",
+        "city": "Città",
+        "gender": "Genere",
+        "details": "Dettagli"
+      }
+    }
+  },
+
+  "tabelle-dettaglio-section": {
+    "title": "Dettagli di",
+    "subtitle": "Informazioni personali",
+    "informazioni": {
+      "cittaResidenza": "Città di residenza",
+      "luogoNascita": "Luogo di nascita",
+      "dataNascita": "Data di nascita",
+      "indirizzoResidenza": "Indirizzo di Residenza",
+      "statoCivile": "Stato Civile",
+      "mail": "Mail",
+      "phone": "Numero di telefono"
+    }
+  },
+  "test-section": {
+    "title": "Prova"
+  },
+
+  "home-section": {
+    "hero": {
+      "heroTitle": "Benvenuto",
+      "heroText": "Accedi ai servizi INPS, consulta le tue pratuche e gestisci le tue prestazioni in un unico posto.",
+      "searchBar": {
+        "placeholder": "Cerca un servizio (es. NASpI, pensione, assegno unico...)"
+      },
+      "button": {
+        "search": "Cerca"
+      }
+    }
+  }
+}

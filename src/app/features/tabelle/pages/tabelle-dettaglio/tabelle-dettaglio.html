@@ -1,0 +1,35 @@
+@if (tabelleStore.userDetailsLoading()) {
+  <div
+    class="absolute inset-0 z-50 flex items-center justify-center bg-white/70"
+  >
+    <app-loader />
+  </div>
+} @else {
+  <div>
+    <div class="my-4">
+      <ngx-sirio-button
+        type="button"
+        icon="fas fa-arrow-left"
+        (clickEvent)="back()"
+        >{{ 'SHARED.button.back' | translate }}</ngx-sirio-button
+      >
+    </div>
+
+    <div>
+      <h1>
+        {{ 'tabelle-dettaglio-section.title' | translate }}
+        {{ userInfo()?.nome }}
+        {{ userInfo()?.cognome }}
+      </h1>
+      <h2>{{ 'tabelle-dettaglio-section.subtitle' | translate }}</h2>
+      <div class="flex flex-col gap-2">
+        @for (info of userDetails; track info.key) {
+          <p>
+            <strong>{{ info.title | translate }}: </strong
+            >{{ userInfo()?.[info.key] }}
+          </p>
+        }
+      </div>
+    </div>
+  </div>
+}

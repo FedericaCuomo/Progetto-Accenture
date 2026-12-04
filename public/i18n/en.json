@@ -1,0 +1,119 @@
+{
+  "SHARED": {
+    "button": {
+      "search": "Search",
+      "cancel": "Cancel",
+      "back": "Go back"
+    },
+    "select": {
+      "placeHolder": {
+        "language": "Language"
+      },
+      "language": {
+        "italian": "Italian",
+        "english": "English"
+      }
+    },
+    "form": {
+      "name": {
+        "placeholder": "Enter name",
+        "label": "Name",
+        "textFeedback": "Name must be at least 5 characters"
+      },
+      "surname": {
+        "placeholder": "Enter surname",
+        "label": "Surname",
+        "textFeedback": "Last name must be at least 5 characters"
+      },
+      "date": {
+        "placeholder": "dd/mm/yyyy",
+        "label": "Date of birth",
+        "textFeedback": "Date of birth is required"
+      },
+      "nation": {
+        "placeholder": "Enter nation",
+        "label": "Nation",
+        "textFeedback": "Nation is required"
+      },
+      "city": {
+        "placeholder": "Enter city",
+        "label": "City",
+        "textFeedback": "City is required"
+      },
+      "gender": {
+        "placeholder": "Enter gender",
+        "label": "Gender"
+      },
+      "mail": {
+        "placeholder": "Enter mail",
+        "label": "Mail",
+        "textFeedback": "Enter a valid email"
+      },
+      "cf": {
+        "placeholder": "Enter Fiscal Code",
+        "label": "Fiscal Code",
+        "textFeedback": "Enter a valid Fiscal Code"
+      },
+      "telefono": {
+        "placeholder": "Enter phone number",
+        "label": "Phone number",
+        "textFeedback": "Enter a valid phone number"
+      }
+    },
+    "side-bar": {
+      "home": "Home",
+      "service": "Services",
+      "question": "Questions",
+      "profile": "Profile",
+      "support": "Support",
+      "settings": "Settings",
+      "tables": "Tables",
+      "test": "Test"
+    }
+  },
+
+  "tabelle-section": {
+    "title": "Tables",
+    "table": {
+      "title": {
+        "name": "Name",
+        "surname": "Surname",
+        "date": "Date",
+        "nation": "Nation",
+        "city": "City",
+        "gender": "Gender",
+        "details": "Details"
+      }
+    }
+  },
+
+  "tabelle-dettaglio-section": {
+    "title": "Details of",
+    "subtitle": "Personal information",
+    "informazioni": {
+      "cittaResidenza": "City of residence",
+      "luogoNascita": "Place of birth",
+      "dataNascita": "Date of birth",
+      "indirizzoResidenza": "Residential address",
+      "statoCivile": "Marital status",
+      "mail": "Mail",
+      "phone": "Phone number"
+    }
+  },
+  "test-section": {
+    "title": "Test"
+  },
+
+  "home-section": {
+    "hero": {
+      "heroTitle": "Welcome",
+      "heroText": "Access INPS services, check your applications, and manage your benefits in one place.",
+      "searchBar": {
+        "placeholder": "Search for a service (e.g. NASpI, pension, single allowance...)"
+      },
+      "button": {
+        "search": "Search"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+// :host ::ng-deep {
+//   // Applica il bordo rosso solo ai campi input e select interni ai web component invalidi
+//   ngx-sirio-input.ng-invalid.ng-touched input,
+//   ngx-sirio-select.ng-invalid.ng-touched select,
+//   ngx-sirio-select.ng-invalid.ng-touched [class*="select"] {
+//     border: 2px solid #ef4444 !important;
+//     border-radius: 10px ;
+//   }
+// }
+
+// colora tutte le label all'interno del form
+:host ::ng-deep {
+  ngx-sirio-input label,
+  ngx-sirio-select label {
+    color: #ffffff;
+  }
+}
+
+// l'host sarebbe il tag di angular <app-new-service-form> fixed inset-0: Dice a questo tag di "incollarsi" allo schermo e occuparlo tutto, da cima a fondo e da sinistra a destra.
+:host {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+:host ::ng-deep {
+  ngx-sirio-button {
+    button,
+    .sirio-button {
+      width: 100% !important;
+    }
+  }
+}

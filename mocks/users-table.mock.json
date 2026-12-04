@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Federica",
+    "surname": "Cuomo",
+    "date": "22/11/2000",
+    "nazioni": "Italia",
+    "city": "Napoli",
+    "gender": "Donna"
+  },
+  {
+    "id": 2,
+    "name": "Mario",
+    "surname": "Rossi",
+    "date": "05/07/1993",
+    "nazioni": "Italia",
+    "city": "Milano",
+    "gender": "Uomo"
+  },
+  {
+    "id": 3,
+    "name": "Elisa",
+    "surname": "Esposito",
+    "date": "22/11/2000",
+    "nazioni": "Spagna",
+    "city": "Madrid",
+    "gender": "Altro"
+  }
+]

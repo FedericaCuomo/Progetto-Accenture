@@ -1,0 +1,17 @@
+@layer theme, base, sirio, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+
+@import 'tailwindcss/preflight.css' layer(base);
+
+@import '../node_modules/ngx-sirio-lib-20/source/styles.min.css' layer(sirio);
+
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+html,
+body,
+app-root,
+app-layout {
+  display: block;
+  height: 100%;
+}

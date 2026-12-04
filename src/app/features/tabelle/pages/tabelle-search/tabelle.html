@@ -1,0 +1,249 @@
+@let userInfo = coreStore.userInfo();
+@let tableLoading = tabelleStore.usersLoading();
+<div class="flex min-h-full flex-col gap-10 bg-[#f7f9fb] p-3 px-5 pb-20">
+  <h1>{{ 'tabelle-section.title' | translate }}</h1>
+  <h2>Ciao {{ coreStore.fullname() }}</h2>
+  <p>Mail: {{ userInfo?.mail }}</p>
+  <div class="flex justify-center">
+    <div class="rounded-2xl bg-blue-100 p-5">
+      <form
+        class="flex flex-col gap-5"
+        [formGroup]="searchForm"
+        (ngSubmit)="onSearch()"
+      >
+        <div class="grid grid-cols-3 gap-8">
+          <ngx-sirio-input
+            name="name"
+            ariaLabel="input"
+            formControlName="name"
+            validation
+            [placeholder]="'SHARED.form.name.placeholder' | translate"
+            [label]="'SHARED.form.name.label' | translate"
+            [canValidate]="searchForm.controls.name.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.name.valid ?
+                ''
+              : ('SHARED.form.name.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+          <ngx-sirio-input
+            name="surname"
+            ariaLabel="input"
+            formControlName="surname"
+            validation
+            [placeholder]="'SHARED.form.surname.placeholder' | translate"
+            [label]="'SHARED.form.surname.label' | translate"
+            [canValidate]="searchForm.controls.surname.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.surname.valid ?
+                ''
+              : ('SHARED.form.surname.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+
+          <ngx-sirio-datepicker
+            name="date"
+            formControlName="date"
+            validation
+            labelPopover="La data non deve essere precedente al 1990"
+            [placeholder]="'SHARED.form.date.placeholder' | translate"
+            [label]="'SHARED.form.date.label' | translate"
+            [canValidate]="searchForm.controls.date.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.date.valid ?
+                ''
+              : ('SHARED.form.date.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+
+          <ngx-sirio-select
+            formControlName="nazioni"
+            validation
+            [canValidate]="searchForm.controls.nazioni.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.nazioni.valid ?
+                ''
+              : ('SHARED.form.nation.textFeedback' | translate)
+            "
+            [label]="'SHARED.form.nation.label' | translate"
+            [placeholder]="'SHARED.form.nation.placeholder' | translate"
+          >
+            <ngx-sirio-select-panel ariaLabel="Elementi select">
+              @for (nazione of nazioniOptions(); track nazione.id) {
+                <ngx-sirio-select-option [value]="nazione.id">{{
+                  nazione.descrizione
+                }}</ngx-sirio-select-option>
+              }
+            </ngx-sirio-select-panel>
+          </ngx-sirio-select>
+
+          <ngx-sirio-select
+            formControlName="city"
+            validation
+            [label]="'SHARED.form.city.label' | translate"
+            [placeholder]="'SHARED.form.city.placeholder' | translate"
+            [canValidate]="searchForm.controls.city.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.city.valid ?
+                ''
+              : ('SHARED.form.city.textFeedback' | translate)
+            "
+          >
+            <ngx-sirio-select-panel ariaLabel="Elementi select">
+              @for (city of cityOptions(); track city.id) {
+                <ngx-sirio-select-option [value]="city.id">{{
+                  city.descrizione
+                }}</ngx-sirio-select-option>
+              }
+            </ngx-sirio-select-panel>
+          </ngx-sirio-select>
+
+          <ngx-sirio-radio-group
+            ariaLabel="Scegli un opzione"
+            formControlName="gender"
+            [label]="'SHARED.form.gender.label' | translate"
+          >
+            @for (gender of genderOptions(); track gender.id) {
+              <ngx-sirio-radio-button name="gender" [value]="gender.id">
+                {{ gender.descrizione }}
+              </ngx-sirio-radio-button>
+            }
+          </ngx-sirio-radio-group>
+          <ngx-sirio-input
+            name="mail"
+            ariaLabel="input"
+            formControlName="mail"
+            validation
+            [placeholder]="'SHARED.form.mail.placeholder' | translate"
+            [label]="'SHARED.form.mail.label' | translate"
+            [canValidate]="searchForm.controls.mail.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.mail.valid ?
+                ''
+              : ('SHARED.form.mail.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+          <ngx-sirio-input
+            name="telefono"
+            ariaLabel="input"
+            formControlName="telefono"
+            validation
+            [placeholder]="'SHARED.form.telefono.placeholder' | translate"
+            [label]="'SHARED.form.telefono.label' | translate"
+            [canValidate]="searchForm.controls.telefono.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.telefono.valid ?
+                ''
+              : ('SHARED.form.telefono.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+          <ngx-sirio-input
+            name="cf"
+            ariaLabel="input"
+            formControlName="cf"
+            validation
+            [placeholder]="'SHARED.form.cf.placeholder' | translate"
+            [label]="'SHARED.form.cf.label' | translate"
+            [canValidate]="searchForm.controls.cf.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.cf.valid ?
+                ''
+              : ('SHARED.form.cf.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+        </div>
+        <!-- clickEvent con le tonde perchè Output -->
+        <div class="flex justify-center gap-5">
+          <ngx-sirio-button
+            type="button"
+            color="danger"
+            (clickEvent)="onReset()"
+            >{{ 'SHARED.button.cancel' | translate }}</ngx-sirio-button
+          >
+          <ngx-sirio-button
+            type="submit"
+            color="primary"
+            [disabled]="searchForm.invalid || tableLoading"
+            >{{ 'SHARED.button.search' | translate }}</ngx-sirio-button
+          >
+        </div>
+      </form>
+    </div>
+  </div>
+  @if (errorDate()) {
+    <ngx-sirio-alert type="error" labelClose="Chiudi messaggio di alert">
+      <ngx-sirio-alert-message>
+        <p>
+          <strong>Alert di errore</strong> La data di nascita non può essere
+          precedente al 1990.
+        </p>
+      </ngx-sirio-alert-message>
+    </ngx-sirio-alert>
+  }
+  <div>
+    <!-- @if (tableLoading) {
+      <div
+        class="absolute inset-0 z-50 flex items-center justify-center bg-white/70"
+      >
+        <app-loader />
+      </div>
+    } -->
+
+    @if (showTable()) {
+      @if (tableDataSignal().length === 0 && !tableLoading) {
+        <ngx-sirio-alert type="info" labelClose="Chiudi messaggio di info">
+          <ngx-sirio-alert-message>
+            <p><strong>Info:</strong> Nessun dato disponibile.</p>
+          </ngx-sirio-alert-message>
+        </ngx-sirio-alert>
+      } @else {
+        @if (tableDataSignal()) {
+          <ngx-sirio-table-container>
+            <table
+              sirioTable
+              [isLoading]="tableLoading"
+              [dataSource]="tableDataSignal()"
+              [isDarkTheme]="true"
+            >
+              @for (col of columnsData; track col.key) {
+                <ng-container [sirioColumnDef]="col.key">
+                  <th *sirioHeaderCellDef sirioHeaderCell>
+                    {{ col.title | translate }}
+                  </th>
+                  <td *sirioCellDef="let element" sirioCell>
+                    @if (col.key === 'details') {
+                      <button type="button" (click)="openDetails(element)">
+                        <span class="fa-solid fa-eye"></span>
+                      </button>
+                    } @else {
+                      {{ element[col.key] }}
+                    }
+                  </td>
+                </ng-container>
+              }
+              <tr *sirioHeaderRowDef="displayedColumns" sirioHeaderRow></tr>
+              <tr
+                *sirioRowDef="let row; columns: displayedColumns"
+                sirioRow
+              ></tr>
+            </table>
+          </ngx-sirio-table-container>
+        }
+      }
+    } @else {
+      <ngx-sirio-alert type="info" labelClose="Chiudi messaggio di info">
+        <ngx-sirio-alert-message>
+          <p>
+            <strong>Info:</strong> Compila il form per poter visualizzare i dati
+          </p>
+        </ngx-sirio-alert-message>
+      </ngx-sirio-alert>
+    }
+  </div>
+</div>
