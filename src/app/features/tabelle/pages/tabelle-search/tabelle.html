@@ -23,7 +23,7 @@
             [textFeedback]="
               searchForm.controls.name.valid ?
                 ''
-              : 'Il nome deve avere minimo 5 caratteri'
+              : ('SHARED.form.name.textFeedback' | translate)
             "
             [showWhenValid]="true"
           />
@@ -38,7 +38,7 @@
             [textFeedback]="
               searchForm.controls.surname.valid ?
                 ''
-              : 'Il cognome deve avere minimo 5 caratteri'
+              : ('SHARED.form.surname.textFeedback' | translate)
             "
             [showWhenValid]="true"
           />
@@ -52,7 +52,9 @@
             [label]="'SHARED.form.date.label' | translate"
             [canValidate]="searchForm.controls.date.touched ? true : false"
             [textFeedback]="
-              searchForm.controls.date.valid ? '' : 'La data è obbligatoria'
+              searchForm.controls.date.valid ?
+                ''
+              : ('SHARED.form.date.textFeedback' | translate)
             "
             [showWhenValid]="true"
           />
@@ -64,7 +66,7 @@
             [textFeedback]="
               searchForm.controls.nazioni.valid ?
                 ''
-              : 'La nazione è obbligatoria'
+              : ('SHARED.form.nation.textFeedback' | translate)
             "
             [label]="'SHARED.form.nation.label' | translate"
             [placeholder]="'SHARED.form.nation.placeholder' | translate"
@@ -85,7 +87,9 @@
             [placeholder]="'SHARED.form.city.placeholder' | translate"
             [canValidate]="searchForm.controls.city.touched ? true : false"
             [textFeedback]="
-              searchForm.controls.city.valid ? '' : 'La città è obbligatoria'
+              searchForm.controls.city.valid ?
+                ''
+              : ('SHARED.form.city.textFeedback' | translate)
             "
           >
             <ngx-sirio-select-panel ariaLabel="Elementi select">
@@ -108,6 +112,51 @@
               </ngx-sirio-radio-button>
             }
           </ngx-sirio-radio-group>
+          <ngx-sirio-input
+            name="mail"
+            ariaLabel="input"
+            formControlName="mail"
+            validation
+            [placeholder]="'SHARED.form.mail.placeholder' | translate"
+            [label]="'SHARED.form.mail.label' | translate"
+            [canValidate]="searchForm.controls.mail.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.mail.valid ?
+                ''
+              : ('SHARED.form.mail.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+          <ngx-sirio-input
+            name="telefono"
+            ariaLabel="input"
+            formControlName="telefono"
+            validation
+            [placeholder]="'SHARED.form.telefono.placeholder' | translate"
+            [label]="'SHARED.form.telefono.label' | translate"
+            [canValidate]="searchForm.controls.telefono.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.telefono.valid ?
+                ''
+              : ('SHARED.form.telefono.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
+          <ngx-sirio-input
+            name="cf"
+            ariaLabel="input"
+            formControlName="cf"
+            validation
+            [placeholder]="'SHARED.form.cf.placeholder' | translate"
+            [label]="'SHARED.form.cf.label' | translate"
+            [canValidate]="searchForm.controls.cf.touched ? true : false"
+            [textFeedback]="
+              searchForm.controls.cf.valid ?
+                ''
+              : ('SHARED.form.cf.textFeedback' | translate)
+            "
+            [showWhenValid]="true"
+          />
         </div>
         <!-- clickEvent con le tonde perchè Output -->
         <div class="flex justify-center gap-5">

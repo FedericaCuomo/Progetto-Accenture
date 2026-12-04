@@ -17,23 +17,28 @@
     "form": {
       "name": {
         "placeholder": "Inserisci nome",
-        "label": "Nome"
+        "label": "Nome",
+        "textFeedback": "Il nome deve avere minimo 5 caratteri"
       },
       "surname": {
         "placeholder": "Inserisci cognome",
-        "label": "Cognome"
+        "label": "Cognome",
+        "textFeedback": "Il cognome deve avere minimo 5 caratteri"
       },
       "date": {
         "placeholder": "gg/mm/aaaa",
-        "label": "Data di nascita"
+        "label": "Data di nascita",
+        "textFeedback": "La data è obbligatoria"
       },
       "nation": {
         "placeholder": "Inserisci la nazione",
-        "label": "Nazione"
+        "label": "Nazione",
+        "textFeedback": "La nazione è obbligatoria"
       },
       "city": {
         "placeholder": "Inserisci la città",
-        "label": "Città"
+        "label": "Città",
+        "textFeedback": "La città è obbligatoria"
       },
       "gender": {
         "placeholder": "Inserisci il genere",
@@ -41,11 +46,18 @@
       },
       "mail": {
         "placeholder": "Inserisci la mail",
-        "label": "Mail"
+        "label": "Mail",
+        "textFeedback": "Inserisci una email valida"
       },
       "cf": {
-        "placeholder": "Inserisci il CF",
-        "label": "CF"
+        "placeholder": "Inserisci il Codice Fiscale",
+        "label": "Codice Fiscale",
+        "textFeedback": "Inserisci un Codice Fiscale valido"
+      },
+      "telefono": {
+        "placeholder": "Inserisci il numero di telefono",
+        "label": "Numero di telefono",
+        "textFeedback": "Inserisci un numero di telefono valido"
       }
     },
     "side-bar": {

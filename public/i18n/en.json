@@ -17,23 +17,28 @@
     "form": {
       "name": {
         "placeholder": "Enter name",
-        "label": "Name"
+        "label": "Name",
+        "textFeedback": "Name must be at least 5 characters"
       },
       "surname": {
         "placeholder": "Enter surname",
-        "label": "Surname"
+        "label": "Surname",
+        "textFeedback": "Last name must be at least 5 characters"
       },
       "date": {
         "placeholder": "dd/mm/yyyy",
-        "label": "Date of birth"
+        "label": "Date of birth",
+        "textFeedback": "Date of birth is required"
       },
       "nation": {
         "placeholder": "Enter nation",
-        "label": "Nation"
+        "label": "Nation",
+        "textFeedback": "Nation is required"
       },
       "city": {
         "placeholder": "Enter city",
-        "label": "City"
+        "label": "City",
+        "textFeedback": "City is required"
       },
       "gender": {
         "placeholder": "Enter gender",
@@ -41,11 +46,18 @@
       },
       "mail": {
         "placeholder": "Enter mail",
-        "label": "Mail"
+        "label": "Mail",
+        "textFeedback": "Enter a valid email"
       },
       "cf": {
-        "placeholder": "Enter CF",
-        "label": "CF"
+        "placeholder": "Enter Fiscal Code",
+        "label": "Fiscal Code",
+        "textFeedback": "Enter a valid Fiscal Code"
+      },
+      "telefono": {
+        "placeholder": "Enter phone number",
+        "label": "Phone number",
+        "textFeedback": "Enter a valid phone number"
       }
     },
     "side-bar": {

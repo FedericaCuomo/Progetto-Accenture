@@ -7,6 +7,9 @@ export type AnagraficaForm = {
   nazioni: FormControl<string | null>;
   city: FormControl<string | null>;
   gender: FormControl<string | null>;
+  mail: FormControl<string | null>;
+  telefono: FormControl<string | null>;
+  cf: FormControl<string | null>;
 };
 export type AnagraficaFormPRova = {
   name: FormControl<string | null>;

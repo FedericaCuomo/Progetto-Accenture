@@ -84,6 +84,10 @@ export class Tabelle {
   errorServiceTable = signal<boolean>(false);
   showTable = computed<boolean>(() => this.hasSearched() && !this.errorDate());
 
+  emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+  phoneRegex = /^[0-9]{10}/;
+  CFRegex = /^[A-Z]{6}[0-9]{2}[A-EHLMPR-T][0-9]{2}[A-Z][0-9]{3}[A-Z]$/i;
+
   displayedColumns = [
     'name',
     'surname',
@@ -117,6 +121,18 @@ export class Tabelle {
     nazioni: new FormControl<string | null>('', [Validators.required]),
     city: new FormControl<string | null>('', [Validators.required]),
     gender: new FormControl<string | null>('', [Validators.required]),
+    mail: new FormControl<string | null>('', [
+      Validators.required,
+      Validators.pattern(this.emailRegex),
+    ]),
+    telefono: new FormControl<string | null>('', [
+      Validators.required,
+      Validators.pattern(this.phoneRegex),
+    ]),
+    cf: new FormControl<string | null>('', [
+      Validators.required,
+      Validators.pattern(this.CFRegex),
+    ]),
   });
 
   ngOnInit() {
